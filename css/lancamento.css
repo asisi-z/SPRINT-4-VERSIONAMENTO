@@ -1,0 +1,74 @@
+ .video {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     margin: 0;
+ }
+
+ .video iframe {
+     width: 100%;
+     height: 400px;
+     display: block;
+     border: none;
+ }
+
+ .carros {
+     display: flex;
+     justify-content: center;
+     align-items: center;
+     align-items: flex-start;
+     text-align: center;
+     gap: 40px;
+     margin-bottom: 30px;
+ }
+
+ .btn-compare {
+     display: flex;
+     background-color: #1b357e;
+     color: white;
+     padding: 9px;
+     border-radius: 5px;
+     border: 0;
+     justify-content: center;
+     margin: 0 auto;
+ }
+
+  @media (max-width: 1025px) {
+     .carros { 
+         display: flex;
+         flex-direction: column;
+         justify-content: center;
+         align-items: center;
+     }
+
+     main{
+        height: fit-content;
+     }
+ }
+
+ @media (max-width:480px) {
+     .divRodape {
+         width: fit-content;
+     }
+
+     header {
+         flex-direction: column;
+         gap: 3px
+     }
+
+     nav ul {
+         grid-column: 2;
+         display: flex;
+         gap: 15px;
+     }
+
+     .logo {
+         display: flex;
+     }
+
+     footer {
+         flex-direction: column;
+         gap: 3px
+     }
+ }
+

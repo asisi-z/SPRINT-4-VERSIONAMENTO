@@ -1,0 +1,71 @@
+ 
+
+.contato{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    margin: 80px auto;
+    max-width: 1200px;
+    padding: 0 20px;
+}
+
+
+.perguntas{
+    padding: 10px;
+    flex: 0;
+    flex-direction: column;
+    max-width: 500px;
+    border-radius: 15px; 
+    width: 100%;
+}
+
+.perguntas  form {
+    display: flex;
+    flex-direction: column; 
+    gap: 10px;
+}
+.perguntas input, .perguntas select{
+    padding: 8px 16px; 
+    border-radius: 20px;
+    border: 1px solid grey;
+    margin: 2px;
+}
+
+.perguntas button{
+    width: fit-content;
+    border: 1px;
+    background-color: #1351d8;
+    padding: 8px 16px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin: 5px;
+}
+.perguntas button:hover{
+    background-color: #1b357e;
+} 
+
+@media (max-width: 590px){
+    .contato{
+        display: flex; 
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 40px;
+    }
+
+    .perguntas{
+        display: flex; 
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    form{
+        flex-direction: column;
+    }
+
+    .perguntas button{
+        margin:  0 auto;
+    }
+}
